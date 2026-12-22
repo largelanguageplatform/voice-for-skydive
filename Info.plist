@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleIdentifier</key><string>io.llynx.skydive-preview</string>
+  <key>CFBundleName</key><string>Llynx for Skydive</string>
+  <key>CFBundleExecutable</key><string>LlynxSkydive</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>CFBundleShortVersionString</key><string>0.1.0</string>
+  <key>CFBundleVersion</key><string>28</string>
+  <key>LSMinimumSystemVersion</key><string>15.0</string>
+  <key>NSMicrophoneUsageDescription</key><string>While Llynx is speaking, it checks for a voice so that it can stop when you talk. Nothing is recorded or sent.</string>
+  <key>NSHighResolutionCapable</key><true/>
+</dict>
+</plist>
