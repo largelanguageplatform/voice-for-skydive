@@ -1,4 +1,4 @@
-# Llynx for Skydive
+# Llynx Voice for Skydive
 
 Hear [Skydive](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) in a Llynx voice. You talk to Skydive on your Mac as usual, and Llynx says what it's doing and then its answer. Talk over Llynx to make it stop.
 
