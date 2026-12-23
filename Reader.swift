@@ -1,11 +1,11 @@
 import SwiftUI
 
-// Speaks each new Skydive title, until stopped or talked over.
 // A microphone open for as long as this is kept.
 struct Listener {
     let kind: String, echoFree: Microphone.Meter?, hearsVoice: () -> Bool, loudness: () -> String
 }
 
+// Speaks each new Skydive title, until stopped or talked over.
 @MainActor
 final class Reader: ObservableObject {
     enum State: Equatable { case off, waiting, speaking, paused, problem(String) }
